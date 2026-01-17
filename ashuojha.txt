@@ -1,0 +1,1 @@
+patient :poonam | age : 45 | adultdose : 500 mg | young's : 0.00 mg | clark's : 0.00 mg 
