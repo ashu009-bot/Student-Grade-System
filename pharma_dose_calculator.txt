@@ -1,0 +1,7 @@
+Patient: ashu | Age: 23 | Adult Dose: 500mg | Young's: 0.00mg | Clark's: 0.00mg
+Patient: sarthak | Age: 13 | Adult Dose: 500mg | Young's: 260.00mg | Clark's: 285.71mg
+Patient: satyam | Age: 13 | Adult Dose: 500mg | Young's: 260.00mg | Clark's: 342.86mg
+Patient: anuj | Age: 22 | Adult Dose: 500mg | Young's: 0.00mg | Clark's: 0.00mg
+Patient: ashok | Age: 23 | Adult Dose: 500mg | Young's: 0.00mg | Clark's: 0.00mg
+Patient: fatima azmat | Age: 25 | Adult Dose: 500mg | Young's: 0.00mg | Clark's: 0.00mg
+Patient: ashu | Age: 12 | Adult Dose: 500mg | Young's: 250.00mg | Clark's: 85.71mg
