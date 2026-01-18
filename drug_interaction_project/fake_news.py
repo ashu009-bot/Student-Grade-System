@@ -23,8 +23,3 @@ while True:
   if repeat != "yes":
        print("thats for today-----good bye--!")
        break
-
-
-  
-
- 
